@@ -1,0 +1,15 @@
+# Perfil de Davi Kenji Tota Kawanishi
+## Sobre mim
+- Estudante de Desenvolvimento de Sistemas
+- Aprendendo Git e GitHub
+- Meta: Tornar-me Engenheiro da computação focado em sistemas embarcados, computação quântica, nuvem e redes
+## Habilidades em desenvolvimento
+- [ ] Git básico
+- [ ] HTML/CSS
+- [ ] JavaScript
+- [ ] Trabalho em equipe
+- [ ] Rust
+## Contato
+- GitHub: davikenji89@gmail.com
+- E-mail: davikenji89@gmail.com
+*Criado em: 02/03/2026
